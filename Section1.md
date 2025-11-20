@@ -6,3 +6,4 @@
 # 4. Download Source Code
 https://github.com/RameshMF/springboot-kafka-course
 # Section-2 Apache Kafka installation
+![alt text](image-10.png)![alt text](image-11.png)![alt text](image-12.png)
